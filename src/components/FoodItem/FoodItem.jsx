@@ -9,7 +9,7 @@ const FoodItem = ({ id, name, price, description, image }) => {
   return (
     <div className="food-item">
       <div className="food-item-img-container">
-        <img className="food-item-image" src={url + "/images/" + image}></img>
+        <img className="food-item-image" src={image}></img>
         {!cartItems[id] ? (
           <div className="add">
             <i onClick={() => addToCart(id)} className={assets.add_icon} />
